@@ -1,0 +1,6 @@
+{
+  "name": "canli-spor",
+  "main": "worker-tek-dosya.js",
+  "compatibility_date": "2025-09-01",
+  "vars": { "CACHE_SECONDS": "900" }
+}
