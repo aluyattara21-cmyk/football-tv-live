@@ -1,0 +1,9 @@
+{
+  "name": "canli-spor",
+  "main": "_worker.js",
+  "compatibility_date": "2025-09-01",
+  "vars": { "CACHE_SECONDS": "900" },
+  "kv_namespaces": [
+    { "binding": "STORE", "id": "82d60160877547a9aa229097700c8656" }
+  ]
+}
